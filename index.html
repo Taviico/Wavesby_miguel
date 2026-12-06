@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Miguel · Inicio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE personal y cálido: un estudio donde conviven acuarela, música y equipo de red
+   IDEA la mesa de trabajo de Miguel: un cuaderno de bocetos con pestañas por tema
+   PICTURE la foto del escritorio (acuarela, sintetizador, monitores) a sangre a la derecha del hero
+   COLOUR blanco papel, tinta café oscura, azul acuarela y ocre de la paleta de pinturas
+   TYPE Manrope 800 para títulos + Manrope para texto
+   LAYOUT laptop: título izquierda / foto a sangre derecha; luego tarjetas grandes (personal) y pequeñas (técnico). Teléfono: todo apilado */
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#15130f);--card:light-dark(#ffffff,#1e1b16);--ink:light-dark(#1f1a14,#f1ece3);--soft:light-dark(#5e554a,#b5ab9c);--line:light-dark(#e7e1d6,#2f2a22);--blue:light-dark(#2a64a8,#7fb0ea);--ochre:light-dark(#d99a2b,#e8b252);--tint:light-dark(#f2eee6,#201d18)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+img{max-width:100%;display:block}
+h1,h2,h3{line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:24px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:18px}
+.logo svg{width:40px;height:28px}
+.nav{display:flex;gap:4px;margin-left:auto;align-items:center;list-style:none;padding:0;margin-block:0}
+.nav>li>a,.nav summary{display:block;padding:10px 12px;border-radius:8px;text-decoration:none;font-weight:600;font-size:15px;cursor:pointer;list-style:none}
+.nav summary::-webkit-details-marker{display:none}
+.nav>li>a:hover,.nav summary:hover{background:var(--tint)}
+.nav .on{box-shadow:inset 0 -2px 0 var(--ink);border-radius:0}
+.nav details{position:relative}
+.nav summary::after{content:"";display:inline-block;width:6px;height:6px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);margin:0 0 3px 8px}
+.menu{position:absolute;right:0;top:calc(100% + 6px);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px;min-width:230px;box-shadow:0 12px 30px rgb(0 0 0/.12)}
+.menu a{display:flex;gap:10px;align-items:center;padding:10px 12px;border-radius:8px;text-decoration:none;font-weight:600}
+.menu a:hover{background:var(--tint)}
+.menu svg,.ic{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.burger{display:none;margin-left:auto}
+.burger summary{list-style:none;padding:10px;border-radius:8px;cursor:pointer;font-weight:700}
+.burger summary::-webkit-details-marker{display:none}
+.burger .menu{right:max(4vw,16px);position:fixed;top:64px;max-height:80vh;overflow:auto}
+@media(max-width:980px){.nav{display:none}.burger{display:block}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="Inicio">
+      <svg viewBox="0 0 40 28"><path d="M3 25 L13 4 L20 17 L27 4 L37 25" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="miter" stroke-linecap="square"/></svg>
+      Miguel
+    </a>
+    <ul class="nav">
+      <li><a class="on" href="#inicio">Inicio</a></li>
+      <li><a href="#arte">Arte</a></li>
+      <li><a href="#musica">Música</a></li>
+      <li><details><summary>Técnico</summary>
+        <div class="menu">
+          <a href="#core"><svg viewBox="0 0 24 24"><circle cx="12" cy="11" r="2"/><path d="M12 13v8M8 7a6 6 0 0 0 0 8M16 7a6 6 0 0 1 0 8M5 4a10 10 0 0 0 0 14M19 4a10 10 0 0 1 0 14"/></svg>Core</a>
+          <a href="#redes"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M6 16v-4h12v4"/></svg>Redes</a>
+          <a href="#seguridad"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>Seguridad</a>
+          <a href="#ia"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="M11 7l-5 10M13 7l5 10M7 19h10"/></svg>IA / Claude</a>
+          <a href="#casos"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.5-.5-2.5z"/></svg>Casos reales</a>
+          <a href="#glosario"><svg viewBox="0 0 24 24"><path d="M3 5h6a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H3zM21 5h-6a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h7z"/></svg>Glosario</a>
+        </div></details></li>
+      <li><a href="#diy">DIY</a></li>
+      <li><a href="#recomendados">Recomendados</a></li>
+      <li><a href="#til">TIL</a></li>
+      <li><a href="#sobre">Sobre mí</a></li>
+    </ul>
+    <details class="burger"><summary aria-label="Menú">Menú ☰</summary>
+      <div class="menu">
+        <a href="#inicio">Inicio</a><a href="#arte">Arte</a><a href="#musica">Música</a><a href="#core">Core</a><a href="#redes">Redes</a><a href="#seguridad">Seguridad</a><a href="#ia">IA / Claude</a><a href="#casos">Casos reales</a><a href="#diy">DIY</a><a href="#recomendados">Recomendados</a><a href="#til">TIL</a><a href="#glosario">Glosario</a><a href="#sobre">Sobre mí</a>
+      </div></details>
+  </div>
+</header>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);min-height:min(78svh,620px);border-bottom:1px solid var(--line)}
+.hero .txt{display:flex;flex-direction:column;justify-content:center;gap:22px;padding:48px max(4vw,16px) 48px max(5vw,16px,calc((100vw - 1240px)/2 + 4vw))}
+.hero h1{font-size:clamp(38px,4.6vw,60px);font-weight:800}
+.hero h1 span{display:block}
+.hero p{font-size:17px;color:var(--soft);max-width:30em;margin:0}
+.rule{width:96px;height:3px;background:var(--ink)}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;font-weight:700;text-decoration:none;border:1.5px solid var(--ink)}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.btn:hover{transform:translateY(-1px)}
+.btn{transition:transform .15s}
+.hero .pic{position:relative;overflow:hidden}
+.hero .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 50%}
+.hero .pic::before{content:"";position:absolute;inset:0 auto 0 0;width:18%;background:linear-gradient(90deg,var(--bg),transparent);z-index:1}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.hero .pic{min-height:280px;order:2}.hero .pic::before{display:none}.hero .txt{padding:36px max(4vw,16px)}}
+</style>
+<section class="hero" id="inicio">
+  <div class="txt">
+    <h1><span>Arte, Música</span><span>y Tecnología</span><span>de Redes</span></h1>
+    <div class="rule"></div>
+    <p>Hola, soy Miguel. Ingeniero de Core móvil en Guatemala. Aquí guardo lo que dibujo, la música que hago y todo lo que voy aprendiendo de redes, seguridad e IA, ordenado para encontrarlo después.</p>
+    <div class="cta">
+      <a class="btn solid" href="#ultimo">Lo último publicado</a>
+      <a class="btn" href="#sobre">Sobre mí</a>
+    </div>
+  </div>
+  <div class="pic"><img src="img/hero.jpg" alt="Escritorio con acuarela de una calle colonial, pinceles, controlador MIDI y monitores de estudio"></div>
+</section>
+
+<style>
+.band{padding-block:clamp(40px,5vw,72px)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.head h2{font-size:clamp(26px,3vw,36px);font-weight:800}
+.head p{margin:6px 0 0;color:var(--soft)}
+.head a{font-weight:700;text-decoration:none;color:var(--blue)}
+.big{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgb(0 0 0/.10)}
+.card .ph{aspect-ratio:16/7;overflow:hidden;background:var(--tint)}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .ph img{transform:scale(1.04)}
+.card .b{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:700}
+.card p{margin:0;color:var(--soft);font-size:15px}
+.big .ph{aspect-ratio:16/8}
+@media(max-width:860px){.big{grid-template-columns:1fr 1fr}.big .card:last-child{grid-column:1/-1}}
+@media(max-width:560px){.big{grid-template-columns:1fr}}
+</style>
+<section class="band">
+  <div class="wrap">
+    <div class="head"><div><h2>Lo personal</h2><p>Lo que hago fuera del trabajo.</p></div></div>
+    <div class="big">
+      <a class="card" id="arte" href="#arte">
+        <div class="ph"><img src="img/arte.jpg" alt="Boceto a tinta de una cúpula colonial"></div>
+        <div class="b"><h3><svg class="ic" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.5-.8 1.2-1.6-.4-1 .3-2.4 1.6-2.4H17a4 4 0 0 0 4-4c0-5.5-4-10-9-10z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="14.5" cy="7" r="1"/></svg>Arte</h3>
+        <p>Dibujo, urban sketching y acuarela. Galería, procesos y los materiales que uso.</p></div>
+      </a>
+      <a class="card" id="musica" href="https://www.youtube.com/@TAVIICO">
+        <div class="ph"><img src="img/musica.jpg" alt="Controlador con pads de colores y perillas"></div>
+        <div class="b"><h3><svg class="ic" viewBox="0 0 24 24"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="7" rx="1.5"/><rect x="17" y="14" width="4" height="7" rx="1.5"/></svg>Música</h3>
+        <p>Música electrónica y sets de DJ. Mezclas y lo que estoy produciendo.</p><p style="color:var(--blue);font-weight:700">Ver canal en YouTube · @TAVIICO →</p></div>
+      </a>
+      <a class="card" id="diy" href="#diy">
+        <div class="ph"><img src="img/diy.jpg" alt="Placa de desarrollo con cables de colores en una protoboard"></div>
+        <div class="b"><h3><svg class="ic" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.5-.5-2.5z"/></svg>DIY</h3>
+        <p>Proyectos hechos a mano: electrónica, hardware, mods y el laboratorio en casa.</p></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<style>
+.tech{background:var(--tint);border-block:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.grid .ph{aspect-ratio:16/6}
+.draw{display:grid;place-items:center;height:100%;color:var(--blue)}
+.draw svg{width:64px;height:64px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.core .ph{background:linear-gradient(135deg,color-mix(in srgb,var(--blue) 22%,var(--card)),var(--card))}
+.ia .ph{background:linear-gradient(135deg,color-mix(in srgb,var(--ochre) 28%,var(--card)),var(--card))}
+.ia .draw{color:var(--ochre)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.tags span{font-size:13px;font-weight:600;padding:3px 9px;border-radius:999px;background:var(--tint);color:var(--soft);white-space:nowrap}
+@media(max-width:860px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+</style>
+<section class="band tech">
+  <div class="wrap">
+    <div class="head"><div><h2>Lo técnico</h2><p>Notas de trabajo, explicadas para que cualquiera pueda seguirlas.</p></div></div>
+    <div class="grid">
+      <a class="card core" id="core" href="#core">
+        <div class="ph"><div class="draw"><svg viewBox="0 0 64 64"><circle cx="32" cy="26" r="4"/><path d="M32 30v26M24 56h16M22 16a14 14 0 0 0 0 20M42 16a14 14 0 0 1 0 20M15 9a24 24 0 0 0 0 34M49 9a24 24 0 0 1 0 34"/></svg></div></div>
+        <div class="b"><h3>Core</h3><p>Circuitos y paquetes de punta a punta.</p>
+        <div class="tags"><span>CS / MSC</span><span>PS / EPC</span><span>5GC</span><span>Diameter</span><span>SS7</span></div></div>
+      </a>
+      <a class="card" id="redes" href="#redes">
+        <div class="ph"><img src="img/redes.jpg" alt="Switch con cables de red"></div>
+        <div class="b"><h3>Redes</h3><p>Routing, switching y transporte IP.</p>
+        <div class="tags"><span>BGP</span><span>OSPF</span><span>MPLS</span></div></div>
+      </a>
+      <a class="card" id="seguridad" href="#seguridad">
+        <div class="ph"><img src="img/seguridad.jpg" alt="Pantalla con un candado"></div>
+        <div class="b"><h3>Seguridad</h3><p>Seguridad telco, hardening y conceptos base.</p>
+        <div class="tags"><span>Señalización</span><span>Hardening</span></div></div>
+      </a>
+      <a class="card ia" id="ia" href="#ia">
+        <div class="ph"><div class="draw"><svg viewBox="0 0 64 64"><circle cx="32" cy="14" r="5"/><circle cx="14" cy="48" r="5"/><circle cx="50" cy="48" r="5"/><path d="M29 18 17 44M35 18l12 26M19 48h26"/><path d="M32 30v6M29 33h6"/></svg></div></div>
+        <div class="b"><h3>IA / Claude</h3><p>Cómo uso IA en el día a día: prompts, automatización, troubleshooting.</p></div>
+      </a>
+      <a class="card" id="casos" href="#casos">
+        <div class="ph"><img src="img/casos.jpg" alt="Terminal con alarmas"></div>
+        <div class="b"><h3>Casos reales</h3><p>Síntoma, análisis, causa y solución, paso a paso.</p></div>
+      </a>
+      <a class="card" id="glosario" href="#glosario">
+        <div class="ph"><img src="img/glosario.jpg" alt="Libro abierto"></div>
+        <div class="b"><h3>Glosario</h3><p>Siglas telco explicadas en una línea: HLR, VLR, PCRF…</p></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:32px}
+.posts{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.posts li{border-bottom:1px solid var(--line)}
+.posts a{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;padding:16px 0;text-decoration:none}
+.posts time{grid-row:span 2;font-weight:700;font-size:14px;color:var(--soft);white-space:nowrap;width:4.5em}
+.posts strong{font-size:17px}
+.posts a:hover strong{color:var(--blue)}
+.posts small{font-size:14px;color:var(--soft)}
+.note{font-size:13px;color:var(--soft);margin-top:12px}
+.til{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.til img{width:100%;aspect-ratio:16/6;object-fit:cover}
+.til ul{margin:0;padding:8px 20px 18px;list-style:none}
+.til li{padding:10px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.til li:last-child{border:0}
+.til b{color:var(--ochre)}
+.til h3{padding:16px 20px 0;font-size:20px}
+@media(max-width:860px){.two{grid-template-columns:1fr}}
+</style>
+<section class="band" id="ultimo">
+  <div class="wrap two">
+    <div>
+      <div class="head"><div><h2>Lo último publicado</h2></div></div>
+      <ul class="posts">
+        <li><a href="#casos"><time>6 dic</time><strong>Cómo leer un error MAP de punta a punta</strong><small>Casos reales · Core</small></a></li>
+        <li><a href="#core"><time>2 dic</time><strong>Diameter sin miedo: Gx, Gy y Rx explicados con un ejemplo</strong><small>Core</small></a></li>
+        <li><a href="#arte"><time>28 nov</time><strong>Urban sketching en la zona 1: tres bocetos de una tarde</strong><small>Arte</small></a></li>
+        <li><a href="#ia"><time>20 nov</time><strong>Usar Claude para resumir logs largos sin perder el detalle</strong><small>IA / Claude</small></a></li>
+      </ul>
+      <p class="note">Títulos de ejemplo para ver el diseño; los cambiamos por tus posts reales.</p>
+    </div>
+    <div class="til" id="til">
+      <img src="img/til.jpg" alt="Cuaderno con la palabra TIL">
+      <h3>TIL · Hoy aprendí</h3>
+      <ul>
+        <li><b>Core</b> · El cause code de un error no siempre viene del nodo que lo reporta.</li>
+        <li><b>Redes</b> · Un MTU mal ajustado en el transporte puede romper solo el tráfico grande.</li>
+        <li><b>Arte</b> · Mojar el papel antes da degradados más suaves en el cielo.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.recs{background:var(--ink);color:var(--bg)}
+.recs .head p{color:color-mix(in srgb,var(--bg) 70%,var(--ink))}
+.recgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.rec{display:flex;flex-direction:column;gap:2px;padding:16px 18px;border-radius:12px;border:1px solid color-mix(in srgb,var(--bg) 22%,transparent);text-decoration:none}
+a.rec:hover{background:color-mix(in srgb,var(--bg) 10%,transparent)}
+.rec strong{font-size:17px}
+.rec span{font-size:14px;opacity:.75}
+@media(max-width:860px){.recgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.recgrid{grid-template-columns:1fr}}
+</style>
+<section class="band recs" id="recomendados">
+  <div class="wrap">
+    <div class="head"><div><h2>Recomendados</h2><p>Sitios que visito seguido.</p></div></div>
+    <div class="recgrid">
+      <a class="rec" href="https://eternal-jukebox.vercel.app/jukebox"><strong>Eternal Jukebox</strong><span>Canciones que se remezclan infinitamente</span></a>
+      <a class="rec" href="https://web.archive.org/"><strong>Wayback Machine</strong><span>Internet clásico · web.archive.org</span></a>
+      <a class="rec" href="https://nickvsnetworking.com/"><strong>Nick vs Networking</strong><span>Core móvil y telco</span></a>
+      <a class="rec" href="https://www.ipspace.net/"><strong>ipSpace.net</strong><span>Redes y diseño de data center</span></a>
+      <a class="rec" href="https://simonwillison.net/"><strong>Simon Willison</strong><span>IA, LLMs y Claude</span></a>
+      <a class="rec" href="https://danielmiessler.com/"><strong>Daniel Miessler</strong><span>Seguridad e IA</span></a>
+    </div>
+  </div>
+</section>
+
+<style>
+.about{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center}
+.avatar{width:120px;height:120px;border-radius:50%;background:var(--tint);border:1px solid var(--line);display:grid;place-items:center}
+.avatar svg{width:64px;height:44px}
+.about h2{font-size:clamp(26px,3vw,36px);font-weight:800;margin-bottom:8px}
+.about p{margin:0 0 14px;max-width:62ch;color:var(--soft)}
+footer{border-top:1px solid var(--line);padding:24px 0;font-size:14px;color:var(--soft)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:560px){.about{grid-template-columns:1fr}}
+</style>
+<section class="band" id="sobre">
+  <div class="wrap about">
+    <div class="avatar"><svg viewBox="0 0 40 28"><path d="M3 25 L13 4 L20 17 L27 4 L37 25" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="square"/></svg></div>
+    <div>
+      <h2>Sobre mí</h2>
+      <p>Soy Miguel, ingeniero de soporte de Core móvil y vivo en Ciudad de Guatemala. Trabajo con redes de voz, datos y OSS/BSS de operadores en la región. Fuera del trabajo dibujo, pinto con acuarela y hago música electrónica.</p>
+      <a class="btn" href="#inicio">Volver arriba</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><span>© 2026 Miguel · Ciudad de Guatemala · <a href="https://www.youtube.com/@TAVIICO">YouTube @TAVIICO</a></span><span>Hecho a mano, una nota a la vez.</span></div>
+</footer>
+
+<script>
+{
+  document.querySelectorAll('details').forEach(d=>{
+    d.addEventListener('click',e=>{ if(e.target.closest('.menu a')) d.removeAttribute('open'); });
+  });
+  document.addEventListener('click',e=>{
+    document.querySelectorAll('details[open]').forEach(d=>{ if(!d.contains(e.target)) d.removeAttribute('open'); });
+  });
+}
+</script>
+</body>
+</html>
